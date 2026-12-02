@@ -7,7 +7,7 @@ No fixed intermediate record format is required.
 ## Discover the target and its source
 
 Inspect accessible guidance, repositories, and configuration before asking for discoverable information.
-Identify the intended audience, governing instruction hierarchy, related guidance, and the editable source of each target.
+Identify the intended audience, governing instruction hierarchy, related guidance, and the editable source and maintainer of each target.
 Follow applicable contribution and authoring guidance, preserving unrelated changes and repository conventions.
 
 Installed instructions and skills may be copies or links that an installation manager owns.
@@ -16,6 +16,7 @@ Settle their sources as follows:
 - **Owner and source**: When the environment has an installation manager, use it and its guidance to identify each target's owner and editable source before editing.
   Otherwise, follow the environment's established source and installation arrangement, using the supplied repository or document when it is authoritative.
   Report material limits in the available tooling.
+  Locating a source does not show that the user maintains it, since an installed release of someone else's skill also has one.
 - **Failed lookup**: When a lookup for a managed target fails, source discovery remains unresolved.
   Do not bypass the failure by editing an installed copy or link target whose ownership is unverified.
   Continue analysis or preparation that does not depend on the missing source.
@@ -32,7 +33,7 @@ Settle their sources as follows:
    Include the summaries and entry points that lead readers to the target, since they decide whether it is read.
 1. Choose among editing, adding, consolidating, or removing instructions and skills.
    Prefer the smallest coherent change, including supporting documentation needed to use it.
-   Place guidance among skills, user instructions, and project documents as [Guidance placement](placement.md) describes.
+   Place guidance among skills, user instructions, and project documents, and choose the route by who maintains the target, as [Guidance placement](placement.md) describes.
    Follow the user's instruction-file policy.
    This workflow does not require a repository-local `AGENTS.md`.
 1. For skill creation or revision, use available skill-authoring guidance and validators.
@@ -43,7 +44,8 @@ Settle their sources as follows:
    New skills may define task procedures.
    If the solution also needs broader workflow systems or automation implementation, identify that work as a follow-up.
    In that case, complete the in-scope guidance work when it is independently useful.
-1. Before application, produce a concrete change or sufficiently specific proposal to review, with the affected source, expected behavior, and validation approach.
+1. Before application, produce a concrete change or sufficiently specific proposal to review.
+   It names the affected source, the route the change takes, the expected behavior, and the validation approach.
    An analysis-only request stops at findings and a proposal.
    For an application request, proceed within existing authorization.
    Ask only when intent remains unresolved or existing authorization does not cover the action.
