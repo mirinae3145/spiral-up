@@ -16,7 +16,9 @@ Settle their sources as follows:
 - **Owner and source**: When the environment has an installation manager, use it and its guidance to identify each target's owner and editable source before editing.
   Otherwise, follow the environment's established source and installation arrangement, using the supplied repository or document when it is authoritative.
   Report material limits in the available tooling.
-  Locating a source does not show that the user maintains it, since an installed release of someone else's skill also has one.
+- **Maintainer**: Before editing, establish who maintains each target from the setup's records, the installation manager, or the checkout's remote and contribution guide.
+  An editable source does not show that the user maintains it, since a clone of someone else's repository is editable too.
+  Choose the route by that maintainer as [Guidance placement](placement.md) describes.
 - **Failed lookup**: When a lookup for a managed target fails, source discovery remains unresolved.
   Do not bypass the failure by editing an installed copy or link target whose ownership is unverified.
   Continue analysis or preparation that does not depend on the missing source.
