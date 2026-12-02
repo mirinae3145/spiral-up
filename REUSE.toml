@@ -21,6 +21,6 @@ SPDX-License-Identifier = "CC-BY-4.0"
 # Store templates are copied into each user's personal store, so they carry
 # no attribution requirement.
 [[annotations]]
-path = [".gitignore", ".mddtignore", "templates/**"]
+path = [".gitattributes", ".gitignore", ".mddtignore", "templates/**"]
 SPDX-FileCopyrightText = "2026 Taeha Shin"
 SPDX-License-Identifier = "CC0-1.0"

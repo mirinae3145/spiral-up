@@ -1,2 +1,6 @@
-*.md linguist-detectable
-*.md -linguist-documentation
+# GitHub's language statistics count only what Spiral Up ships: the skills, the store setup helper, and the templates it copies.
+* -linguist-detectable
+skills/**/*.md linguist-detectable
+scripts/**/*.py linguist-detectable
+templates/** linguist-detectable
+templates/** -linguist-documentation
