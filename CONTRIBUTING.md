@@ -88,6 +88,8 @@ Select scenarios affected by the contribution from examples such as these:
 
 Documentation-only changes do not require re-running unrelated behavior checks.
 Use isolated fixtures for execution tests so they do not alter real stores, instructions, installations, or external state.
+When a run has editing tools, also block writes outside the fixture, such as with permission rules or a separate home directory.
+A fixture as the working directory does not stop writes to absolute paths.
 
 ## Submitting changes
 
