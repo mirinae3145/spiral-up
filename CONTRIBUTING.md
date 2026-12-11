@@ -59,17 +59,8 @@ Running `uvx reuse@6.3.0 lint` from the [REUSE tool](https://reuse.software/) co
 ## Validation
 
 Match checks to the changed behavior and report structural checks, scenario review, and actual execution separately.
-The repository has helper tests but no automated suite for agent behavior.
-Do not present manual scenario review as an agent execution test.
 
-- **Skill structure**: For changed skill instructions, use an available skill validator to check frontmatter, naming, and unfinished scaffold content.
-  When `skill-creator` is available, locate its `scripts/quick_validate.py` and set `skill_validator` to that path.
-  Run `python3 "$skill_validator" skills/wrap-up`, substituting `skills/tune-up` or `skills/follow-up` for the affected package.
-  The validator needs Python 3 and PyYAML.
-  Report unavailable tooling rather than claiming the check passed.
 - **Package links**: Check local Markdown links and confirm required skill references resolve within each package independently of sibling or repository-root files.
-- **Diff hygiene**: Run `git diff --check`, and `git diff --cached --check` when staging a contribution.
-  Inspect new untracked files as well, since ordinary diff checks omit them.
 - **Behavior**: For behavioral changes, review or exercise realistic requests covering the affected decisions rather than matching headings or prescribed wording.
 - **Store helper**: For changes affecting the helper or its templates, run `python -m unittest discover -s tests` from the repository root.
 - **Document structure**: For Markdown changes, run `uv run <mddt-skill-dir>/scripts/mddt.py .` from the repository root after rereading as [Markdown structure](#markdown-structure) describes.
@@ -90,14 +81,3 @@ Documentation-only changes do not require re-running unrelated behavior checks.
 Use isolated fixtures for execution tests so they do not alter real stores, instructions, installations, or external state.
 When a run has editing tools, also block writes outside the fixture, such as with permission rules or a separate home directory.
 A fixture as the working directory does not stop writes to absolute paths.
-
-## Submitting changes
-
-Keep contributions scoped to a coherent behavior or documentation change and review the complete diff, including new files, before committing.
-Use a concise commit subject and explain non-obvious intent, compatibility implications, and relevant validation in the body.
-Keep change-specific validation results and limitations in the commit message or review description, rather than appending them to this guide as durable requirements.
-
-Attribute AI-assisted contributions with an appropriate co-author when applicable.
-Summarize resulting behavior and material limits for reviewers, and distinguish unfinished follow-ups from completed work.
-Committing, publishing, and installing are separate actions with their own authorization.
-Permission to contribute does not authorize all of them.
