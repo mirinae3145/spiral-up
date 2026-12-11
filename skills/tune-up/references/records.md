@@ -67,7 +67,7 @@ Keep a case active while a material issue, pending decision, or open observation
 
 Before deleting a case, carry forward what later work still needs.
 Ensure the record that carries an open question retains the evidence summary, severity, agent and model, and expected effect.
-Add one row to the store's resolution table with the case ID, a short title, severity, resolution, and retirement date.
+Add one row to the store's resolution table with the case's identifier, a short title, severity, resolution, and retirement date.
 The resolution names the improvement record, source change, or reason no change was needed.
 Redirect links from remaining records to that row or to the carrying record.
 

@@ -14,6 +14,7 @@ Direct change requests enter the [Common update path](update.md) without needing
    Treat a record's attribution, severity, and interpretation as claims to check against its cited evidence.
    Note each incident's severity and the agent and model that acted, assessing severity from the evidence when the record lacks it.
 1. When relevant and available, identify the instruction or skill version in effect at the time, including authorized exceptions.
+   Check whether the relevant guidance was in the agent's context before acting, and preserve uncertainty when the record is incomplete.
    Do not judge a past action solely against wording introduced after it occurred.
    If the applicable version is unknown, state the limit rather than reconstructing it.
 1. Treat later reviews, copied summaries, and recovery updates about one incident as the same occurrence.
