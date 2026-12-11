@@ -107,6 +107,9 @@ Retain the context needed to interpret and prioritize an observation:
   State what remains unknown.
 - **Source and version**: When available and relevant, identify the instruction or skill source and version in effect at the time.
   State when that version is unknown; do not judge past actions solely against current wording.
+- **Guidance read**: When the observation concerns following guidance, identify the instructions, skills, and references read before the action, and any context summary in between.
+  Take them from the session's tool calls rather than from recollection, and state what remains unknown.
+  This separates guidance that was not read from guidance that was read but not followed.
 - **Earlier improvements**: For observations about an earlier improvement, link its existing record and known applied version.
   State whether the changed guidance was used or whether that remains unknown.
 
@@ -135,7 +138,7 @@ Keep a case active while a material issue, pending decision, or open observation
 
 Before deleting a case, carry forward what later work still needs.
 Ensure the record that carries an open question retains the evidence summary, severity, agent and model, and expected effect.
-Add one row to the store's resolution table with the case ID, a short title, severity, resolution, and retirement date.
+Add one row to the store's resolution table with the case's identifier, a short title, severity, resolution, and retirement date.
 The resolution names the improvement record, source change, or reason no change was needed.
 Redirect links from remaining records to that row or to the carrying record.
 

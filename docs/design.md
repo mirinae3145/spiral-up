@@ -79,7 +79,8 @@ When changing how that arrangement is interpreted, preserve documented compatibi
 Do not embed device paths, require a private store layout, or impose universal directory names, case IDs, document headings, or record schemas.
 Tune Up must also handle direct requests without a case store.
 
-Preserve the semantic links between observations, evidence, severity, the agents and models involved, improvement decisions, known guidance versions, application results, checks, and later observations.
+Preserve the semantic links between observations, evidence, severity, the agents and models involved, and the guidance they read before acting.
+Keep them linked to improvement decisions, known guidance versions, application results, checks, and later observations.
 While a case is active, keep its original observations and distinguish facts, explanations, uncertainty, recovery, and revised interpretations.
 Repeated reviews of one incident are not independent occurrences.
 Selective case collection does not establish an overall failure rate.

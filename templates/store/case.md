@@ -6,6 +6,7 @@ Context: task or project.
 Agent: client, model, and relevant settings such as reasoning effort, from the session record, or unknown.
 Severity: level, such as high, medium, or low, and its basis.
 Source and version: instruction or skill source and version in effect, or unknown.
+Guidance read: instructions, skills, and references read before the observed action, and any context summary in between, from the session record, or unknown.
 
 ## Observation and evidence
 
