@@ -44,7 +44,11 @@ Read the selected inputs and follow the references needed to recover:
 For an earlier change, recover the expected effect and relevant source or version when available.
 An observation question does not require a prior improvement record.
 For task continuation, identify the working location, any known branch or revision, unfinished changes, and retained evidence.
+
 Keep confirmed facts, prior claims, proposals, and uncertainty distinguishable.
+Relay a record's proposals, directions, and priorities as that record's, as of when it was written, such as "the 2026-12-11 handoff proposed &hellip;".
+Present one as a person's decision only where the record attributes it to them.
+Mark any judgment of your own as this session's; attribution does not require reassessing each item at every restart.
 
 Recover selectively rather than loading every historical record.
 Inspect accessible source artifacts before asking for information that can be recovered directly.

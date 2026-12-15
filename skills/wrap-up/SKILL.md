@@ -82,3 +82,4 @@ A resolved incident requires no future lesson or observation commitment; follow 
 When a handoff document exists, link it.
 Give enough context for the response to stand on its own without repeating the document.
 For work that will continue, preserve consequential decisions and a clear starting point for the next session or colleague.
+In the summary and any handoff record, mark which decisions, next steps, and priorities the user set or confirmed and which remain the agent's proposals.
