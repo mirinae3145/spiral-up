@@ -29,7 +29,7 @@ Settle their sources as follows:
 ## Design the change
 
 1. Describe the desired behavior, where it applies, and why the change should produce it.
-   For case-derived changes, retain evidence and confidence limits.
+   For case-derived changes, retain the decision the current guidance left unsettled, the evidence, and confidence limits.
    For a direct request, retain the user's intent without demanding an incident history.
    Check existing guidance for overlap, conflicts, placement, and scope before adding content.
    Include the summaries and entry points that lead readers to the target, since they decide whether it is read.

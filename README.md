@@ -39,6 +39,7 @@ Example requests:
 
 Ask Tune Up to improve instructions or skills, review accumulated cases, or assess an earlier change.
 It can edit, add, consolidate, or remove guidance.
+Before proposing new wording from cases, it checks whether the guidance the agent had already settled the decision at issue.
 Direct requests do not require prior case collection.
 You can ask for a proposal before applying changes.
 
@@ -69,6 +70,7 @@ The follow-up procedure depends on the question or work being revisited:
   It assesses whether the evidence supports or challenges the expected effect, or leaves it uncertain.
   Without a relevant observation opportunity, it leaves the question open with a useful condition for checking again.
 - **General handoffs**: It chooses a useful restart point and continues within the requested objective.
+  When several lines of work are still open and the request selects none, it reports each restart point and leaves the choice to you.
   You can also ask for preparation without execution.
 
 Example requests:

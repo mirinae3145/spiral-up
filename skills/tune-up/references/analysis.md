@@ -25,13 +25,20 @@ Direct change requests enter the [Common update path](update.md) without needing
 
 ## Choose the intervention
 
-1. Determine whether the evidence points to unclear, conflicting, or misplaced guidance, failure to follow adequate guidance, or a tool or environment problem.
+1. Name the decision the agent faced and check whether the guidance in its context already settled it.
+   The answer narrows the cause:
+
+   - If the guidance settled it and the agent acted against it, the evidence points to failure to follow adequate guidance; restating the rule does not address that.
+   - If the agent followed the guidance and the outcome was still poor, the evidence questions what the guidance decides, not its wording.
+   - If the guidance did not settle it, the evidence points to unclear, conflicting, or misplaced guidance; prefer revising or combining the text that should have settled it over adding a rule.
+
+   A tool or environment problem can be the cause in any of these cases, so consider it before attributing the incident to guidance or adherence.
    Do not treat an unsupported diagnosis as an established explanation.
-   Consider the proposed intervention's benefit, cost, intended audience, and smallest scope that addresses the evidence.
 
    An explicit user preference can justify a change without recurring cases.
    A causal hypothesis needs evidence appropriate to its uncertainty.
    Repeated incidents invite comparison rather than automatic rule creation.
+   Weigh any change's benefit against its added reading and maintenance cost, for its intended audience and at the smallest scope that addresses the evidence.
 1. Weigh severity alongside recurrence to set priority.
    A high-severity incident can justify prioritizing an improvement from a single case, such as a targeted safeguard against that impact.
    Keep that improvement proportionate and state its limited evidence; low-severity friction usually warrants comparison across cases first.
