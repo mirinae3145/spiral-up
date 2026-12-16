@@ -16,8 +16,11 @@ Reuse results when intervening changes cannot affect them.
 Rerun affected checks when the current state makes their results stale.
 Do not treat missing validation records as either a pass or a failure.
 
-Choose a restart point based on the remaining objective, current dependencies, and unresolved decisions.
+When the records hold several independent lines of work and the request selects none, the choice among them is the user's.
+Report each line's restart point with its source, giving recent activity as one fact among them rather than as the selection.
+Otherwise, choose a restart point based on the remaining objective, current dependencies, and unresolved decisions.
 Do not follow the recorded order mechanically.
+
 When the handoff conflicts with current evidence, explain the difference and adapt within the authorized objective.
 Ask before resolving a difference that would materially change user intent or require an action outside existing authorization.
 
