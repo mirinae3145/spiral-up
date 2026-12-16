@@ -70,7 +70,7 @@ The follow-up procedure depends on the question or work being revisited:
   It assesses whether the evidence supports or challenges the expected effect, or leaves it uncertain.
   Without a relevant observation opportunity, it leaves the question open with a useful condition for checking again.
 - **General handoffs**: It chooses a useful restart point and continues within the requested objective.
-  When the records hold several lines of work and the request selects none, it reports each restart point and leaves the choice to you.
+  When several lines of work are still open and the request selects none, it reports each restart point and leaves the choice to you.
   You can also ask for preparation without execution.
 
 Example requests:

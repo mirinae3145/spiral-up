@@ -16,7 +16,7 @@ Reuse results when intervening changes cannot affect them.
 Rerun affected checks when the current state makes their results stale.
 Do not treat missing validation records as either a pass or a failure.
 
-When the records hold several independent lines of work and the request selects none, the choice among them is the user's.
+When several independent lines of work are still open and the request selects none, the choice among them is the user's.
 Report each line's restart point with its source, giving recent activity as one fact among them rather than as the selection.
 Otherwise, choose a restart point based on the remaining objective, current dependencies, and unresolved decisions.
 Do not follow the recorded order mechanically.
