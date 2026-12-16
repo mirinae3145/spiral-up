@@ -26,8 +26,13 @@ Direct change requests enter the [Common update path](update.md) without needing
 ## Choose the intervention
 
 1. Name the decision the agent faced and check whether the guidance in its context already settled it.
-   If it did, the cause is failure to follow adequate guidance or a tool or environment problem, which restating the rule does not address.
-   If it did not, the guidance is unclear, conflicting, or misplaced; prefer revising or combining the text that should have settled it over adding a rule.
+   The answer narrows the cause:
+
+   - If the guidance settled it and the agent acted against it, the evidence points to failure to follow adequate guidance; restating the rule does not address that.
+   - If the agent followed the guidance and the outcome was still poor, the evidence questions what the guidance decides, not its wording.
+   - If the guidance did not settle it, the evidence points to unclear, conflicting, or misplaced guidance; prefer revising or combining the text that should have settled it over adding a rule.
+
+   A tool or environment problem can be the cause in any of these cases, so consider it before attributing the incident to guidance or adherence.
    Do not treat an unsupported diagnosis as an established explanation.
 
    An explicit user preference can justify a change without recurring cases.
