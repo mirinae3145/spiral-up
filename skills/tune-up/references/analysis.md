@@ -33,7 +33,9 @@ When the input includes accumulated cases, assess the records themselves as well
 - **Open questions**: For an observation question that records keep adding to, name the decision it informs and the evidence that would settle it.
   Close it when further samples would not change that decision.
 
-Treat recurring findings as evidence about the recording guidance, templates, store guidance, and earlier Tune Up conclusions, and route them through the common update path.
+Carry these findings into [Choose the intervention](#choose-the-intervention) as you would findings about incidents.
+There, the decision at issue belongs to the recording session or an earlier review.
+The guidance that should have settled it can be the recording guidance, templates, store guidance, or this analysis procedure.
 
 ## Choose the intervention
 
