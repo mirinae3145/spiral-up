@@ -2,6 +2,7 @@
 
 Use this procedure for accumulated cases, selected observations, and assessments of earlier improvements.
 Direct change requests enter the [Common update path](update.md) without needing this analysis.
+For accumulated cases, it also assesses the records themselves as products of the recording procedure.
 
 ## Establish the evidence
 
@@ -22,6 +23,17 @@ Direct change requests enter the [Common update path](update.md) without needing
    Do not merge uncertain matches or invent occurrence counts.
    Compare separate incidents, useful outcomes, counterexamples, and observed mitigation results, distinguishing problems confined to one agent or model from those seen across them.
    Selective case collection supports comparison, not an overall failure rate or proof of a model-wide tendency.
+
+## Assess the records
+
+When the input includes accumulated cases, assess the records themselves as well, since a session recording within routine practice rarely sees its friction:
+
+- **Retention**: Check whether the retention criteria in effect at the time warranted each record or follow-up, and whether it belonged in an existing record.
+- **Form**: Note fields, labels, or wording that mislead later readers, such as a severity given to a useful outcome.
+- **Open questions**: For an observation question that records keep adding to, name the decision it informs and the evidence that would settle it.
+  Close it when further samples would not change that decision.
+
+Treat recurring findings as evidence about the recording guidance, templates, store guidance, and earlier Tune Up conclusions, and route them through the common update path.
 
 ## Choose the intervention
 
@@ -48,6 +60,7 @@ Direct change requests enter the [Common update path](update.md) without needing
    Do not generalize from one model's behavior to all agents without supporting evidence.
 1. Choose a supported conclusion, such as a targeted guidance change, a new rule or skill, consolidation or removal, further checks, or no change.
    A tool fix may be appropriate but belongs in separate work.
+   A further check names the decision it informs and the evidence that would settle it.
    Make a supported improvement actionable while retaining material uncertainty and counterexamples.
    Pass its purpose, proposed scope, linked evidence, and uncertainties to the common update path.
    The conclusion does not itself authorize application.
