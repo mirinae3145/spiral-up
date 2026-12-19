@@ -14,7 +14,7 @@ Make two independent judgments:
   Record material violations even if later corrected, with the recovery.
   Judge from observed actions, not the final result.
 - **Workflow feedback** &mdash; did the guidance and tools support the work?
-  Review user corrections, failed approaches, and avoidable rework.
+  Review user corrections, instructions the user repeated or that reach beyond the task, failed approaches, and avoidable rework.
   Examples include misleading or conflicting wording, documentation that differs from behavior, repeated exception requests, failed tool calls, and redundant checks or confirmations.
   Also retain helpful guidance or working methods when their observed contribution is useful to preserve or compare.
   Routine success alone is not a finding.

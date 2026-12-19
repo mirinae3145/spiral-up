@@ -72,9 +72,9 @@ Select scenarios affected by the contribution from examples such as these:
 
 | Area | Scenarios |
 | --- | --- |
-| Closeout | Finish versus handoff requests; case recording with and without authorization; unavailable stores. |
+| Closeout | Finish versus handoff requests; case recording with and without authorization; unavailable stores; an instruction the user repeated in the session; a single instruction that reaches beyond the task, and one that does not. |
 | Guidance updates | Case-derived versus direct updates; analysis-only versus application requests; new rules or skills; a target the user maintains for others or only installs; installation manager available, absent, or failing source discovery. |
-| Storage and assessment | Alternate layouts; duplicate incidents; counterexamples; unknown guidance versions or model identity; a severe single incident; uncertain exposure to a prior change. |
+| Storage and assessment | Alternate layouts; duplicate incidents; counterexamples; unknown guidance versions or model identity; a severe single incident; uncertain exposure to a prior change; a useful outcome whose method recurs; retirement judgments awaiting the user's review. |
 | Follow Up | An observation question with no handoff; no relevant observation opportunity; preparation without execution; a handoff superseded by current artifacts. |
 
 Documentation-only changes do not require re-running unrelated behavior checks.

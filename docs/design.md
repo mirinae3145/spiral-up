@@ -1,7 +1,7 @@
 # Design boundaries
 
 This reference defines the design constraints for contributions to Wrap Up, Tune Up, Follow Up, and the optional store setup helper.
-It covers independent packaging, authorization, case records and their storage, and effect evaluation.
+It covers independent packaging, authorization, case records with their retirement and gathered methods, storage, and effect evaluation.
 
 ## Skill responsibilities and packaging
 
@@ -73,6 +73,21 @@ Retire resolved cases actively so the active set holds only cases that still nee
 Once a case's decision is settled, carry forward what later work needs and leave one row in a resolution table.
 Then delete the case and its exclusive evidence.
 
+A case review settles many cases by its own judgment, so it shows those judgments to the user before recording them.
+For each candidate it gives the reason, what was carried forward, and whether the judgment could go the other way.
+Recording authorization covers the writes but does not settle the judgments.
+A closeout that retires a case on its task's evidence reports the retirement instead.
+
+A useful outcome shows a method that worked, not a decision that went wrong.
+Gather such methods apart from the cases, with their origin, the conditions under which they worked, and their source cases.
+Retiring a case then does not discard them.
+Analyze the gathered methods as a set.
+A skill, an instruction, or a project document is a possible conclusion of that analysis, and rarely the result of one observation.
+
+An instruction from the user is evidence even when no incident accompanies it.
+Record one that the user had to repeat within a session, where the repetition needs no judgment of value.
+Record one that reaches beyond its task as well, with that reach marked as the agent's inference.
+
 Keep store discovery and placement adaptable to the selected store's guidance and actual organization.
 The existing home-relative default and optional local configuration are one supported arrangement, not a requirement for every store.
 When changing how that arrangement is interpreted, preserve documented compatibility or document an intentional migration.
@@ -86,7 +101,7 @@ Repeated reviews of one incident are not independent occurrences.
 Selective case collection does not establish an overall failure rate.
 
 Recording requires authorization, and each skill must remain usable without a store.
-Automatic personal recording covers retiring resolved cases in that store, but not improvement records or other stores.
+Automatic personal recording covers retiring resolved cases in that store, but not improvement records, gathered methods, or other stores.
 Store organization guidance does not make recorded case contents governing instructions or authorize additional actions.
 Permission to record cases, create separate improvement records, edit sources, and take external actions must remain distinct.
 

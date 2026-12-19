@@ -65,6 +65,16 @@ A consequential one-off failure can merit a record even when recurrence is unlik
 A near miss with severe potential impact can merit one even when no harm occurred.
 Reporting a material case in the summary does not substitute for recording it, because the summary is not available to later review.
 
+An instruction from the user is material in two situations, even when nothing went wrong:
+
+- **Repeated instructions**: Record an instruction the user gave again because later work in the session had not kept to it.
+  The repetition is the evidence, so the record needs no further judgment of its value, whether or not the instruction reaches beyond the task.
+  Quote the instruction, and note how often it was given and what the agent had done before each repeat.
+- **Instructions that reach beyond the task**: Record an instruction that would plausibly apply to other work and that no guidance in context carried.
+  That reach is your inference, so mark it as one and give its basis.
+  Name it in the closeout summary, where the user can confirm or correct the inference.
+  Leave out an instruction that concerns only this task's object, and treat one that guidance in context already carried as an adherence finding.
+
 Ordinary corrected tool errors, local setup discoveries, and minor implementation retries usually belong only in task context.
 Include them there when needed to explain the result or resume work.
 The ability to write "next time, check X first" does not establish case value.
@@ -102,6 +112,10 @@ Retain the context needed to interpret and prioritize an observation:
 - **Severity**: Judge the actual and potential impact from its consequences, reversibility, and reach, such as user work, external state, or a near miss.
   Use the store's established scale; otherwise give a coarse level, such as high, medium, or low, with its basis.
   Judge severity independently of how often the problem occurred.
+- **Useful outcomes**: Say that the record is a useful outcome, and state what the result was worth instead of grading it as harm.
+  Record the method that produced it, who brought that method, and the conditions under which it worked.
+  The user's request, existing guidance, and the agent's own initiative are different origins.
+  A later guidance review gathers the method from them.
 - **Agent and model**: Identify the agent client and model that performed the work, including relevant versions and settings such as reasoning effort.
   Take them from the environment or session records, such as the settings a client logs with each turn, rather than from recollection.
   State what remains unknown.
@@ -136,6 +150,7 @@ A case is resolved in any of these situations:
 - **Duplicate**: Another record covers the same incident.
 
 Keep a case active while a material issue, pending decision, or open observation question depends on it alone.
+Keep a useful outcome active as well until a guidance review has gathered its method.
 
 Before deleting a case, carry forward what later work still needs.
 Ensure the record that carries an open question retains the evidence summary, severity, agent and model, and expected effect.

@@ -32,7 +32,7 @@ Set `root` to an absolute path valid in your environment.
 Windows and WSL may use different homes and stores.
 On Windows, use a TOML literal string for paths containing backslashes.
 
-Recording cases does not authorize guidance changes or separate improvement records.
+Recording cases does not authorize guidance changes, separate improvement records, or the record of gathered methods that a guidance review keeps.
 If the selected store is unavailable, retain available findings in the response and report any gaps that limit the requested review.
 You can append follow-up evidence within the case's recording authorization.
 Preserve the original account.
