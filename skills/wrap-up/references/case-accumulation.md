@@ -103,7 +103,8 @@ Retain the context needed to interpret and prioritize an observation:
   Use the store's established scale; otherwise give a coarse level, such as high, medium, or low, with its basis.
   Judge severity independently of how often the problem occurred.
 - **Useful outcomes**: Say that the record is a useful outcome, and state what the result was worth instead of grading it as harm.
-  Record what was done beyond what the guidance asked and the conditions under which it worked.
+  Record the method that produced it, who brought that method, and the conditions under which it worked.
+  The user's request, existing guidance, and the agent's own initiative are different origins.
   A later guidance review gathers the method from them.
 - **Agent and model**: Identify the agent client and model that performed the work, including relevant versions and settings such as reasoning effort.
   Take them from the environment or session records, such as the settings a client logs with each turn, rather than from recollection.

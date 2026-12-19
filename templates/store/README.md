@@ -6,7 +6,7 @@ These records connect closeouts, guidance updates, and later follow-ups across s
 - `cases/`: one record per incident, named by its case ID; use the example in `templates/case.md` as a starting point.
 - `evidence/`: the minimum supporting material needed to assess a case.
 - `resolved-cases.md`: one row per retired case, created with the first retirement.
-- `methods.md`: methods that useful outcomes showed, gathered by a guidance review with their conditions and source cases, created with the first one.
+- `methods.md`: methods that useful outcomes showed, gathered by a guidance review with their origin, conditions, and source cases, created with the first one.
 
 Search for related records before writing and append follow-ups to the same incident.
 Give a new incident a stable case ID, such as `CASE-20260101-a1b2c3` from its date and a random suffix, and keep it when the case is revised.

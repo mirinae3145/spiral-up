@@ -56,7 +56,7 @@ Recording does not authorize Git commits, pushes, external feedback, or tracker 
 Keep the methods drawn from useful outcomes apart from the cases that showed them, as [Learn from useful outcomes](analysis.md#learn-from-useful-outcomes) describes.
 Use the place the store designates for them, or `methods.md` at the store root when it designates none.
 
-Each entry keeps the method, the conditions under which it worked, and its source cases with their agents and models.
+Each entry keeps the method, its origin, the conditions under which it worked, and its source cases with their agents and models.
 Once a method has been analyzed, its entry also keeps the conclusion and where the method was placed.
 Follow the store's form for entries instead of imposing one.
 

@@ -79,7 +79,7 @@ Recording authorization covers the writes but does not settle the judgments.
 A closeout that retires a case on its task's evidence reports the retirement instead.
 
 A useful outcome shows a method that worked, not a decision that went wrong.
-Gather such methods apart from the cases, with the conditions under which they worked and their sources.
+Gather such methods apart from the cases, with their origin, the conditions under which they worked, and their source cases.
 Retiring a case then does not discard them.
 Analyze the gathered methods as a set.
 A skill, an instruction, or a project document is a possible conclusion of that analysis, and rarely the result of one observation.

@@ -11,7 +11,7 @@ Guidance read: instructions, skills, and references read before the observed act
 ## Observation and evidence
 
 Describe the expected behavior, what happened, its impact, and the supporting evidence.
-For a useful outcome, describe what was done beyond what the guidance asked and the conditions under which it worked.
+For a useful outcome, describe the method that produced it, who brought that method, and the conditions under which it worked.
 
 ## Recovery and interpretation
 
