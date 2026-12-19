@@ -2,6 +2,7 @@
 
 Use this reference for case input or authorized result recording during a guidance update.
 It covers selecting a store, interpreting the local personal configuration, and preserving linked evidence within recording authorization.
+It also covers gathering the methods that useful outcomes show.
 A direct request can be completed without a case store.
 
 ## Select the store
@@ -50,6 +51,18 @@ Do not change another store's structure merely to make it fit this skill.
 Minimize copied private details and transcripts, and link evidence already retained appropriately.
 Recording does not authorize Git commits, pushes, external feedback, or tracker updates.
 
+## Gather methods
+
+Keep the methods drawn from useful outcomes apart from the cases that showed them, as [Learn from useful outcomes](analysis.md#learn-from-useful-outcomes) describes.
+Use the place the store designates for them, or `methods.md` at the store root when it designates none.
+
+Each entry keeps the method, the conditions under which it worked, and its source cases with their agents and models.
+Once a method has been analyzed, its entry also keeps the conclusion and where the method was placed.
+Follow the store's form for entries instead of imposing one.
+
+Gathering is part of recording a review's results, so it needs that authorization, which case recording alone does not give.
+Without it, list the methods in the response with enough detail to gather them later, and keep their cases active.
+
 ## Retire resolved cases
 
 After an authorized application or a no-change conclusion, retire the cases it resolves within recording authorization.
@@ -62,13 +75,15 @@ A case is resolved in any of these situations:
 - **Improvement applied**: An improvement addressing it has been applied, and another record carries any open observation question.
 - **No change needed**: Analysis concluded that no change is warranted, and no question remains open.
 - **Duplicate**: Another record covers the same incident.
+- **Method gathered**: The case records a useful outcome, and its method has been gathered or judged to hold only inside its project.
 
 Keep a case active while a material issue, pending decision, or open observation question depends on it alone.
+Keep a useful outcome active as well until its method has been gathered.
 
 Before deleting a case, carry forward what later work still needs.
 Ensure the record that carries an open question retains the evidence summary, severity, agent and model, and expected effect.
 Add one row to the store's resolution table with the case's identifier, a short title, severity, resolution, and retirement date.
-The resolution names the improvement record, source change, or reason no change was needed.
+The resolution names the improvement record, source change, gathered method, or reason no change was needed.
 Redirect links from remaining records to that row or to the carrying record.
 
 Then delete the case file and any evidence used only by it, keeping evidence that remaining records reference.

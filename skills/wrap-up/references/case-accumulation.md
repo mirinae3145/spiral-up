@@ -102,6 +102,9 @@ Retain the context needed to interpret and prioritize an observation:
 - **Severity**: Judge the actual and potential impact from its consequences, reversibility, and reach, such as user work, external state, or a near miss.
   Use the store's established scale; otherwise give a coarse level, such as high, medium, or low, with its basis.
   Judge severity independently of how often the problem occurred.
+- **Useful outcomes**: Say that the record is a useful outcome, and state what the result was worth instead of grading it as harm.
+  Record what was done beyond what the guidance asked and the conditions under which it worked.
+  A later guidance review gathers the method from them.
 - **Agent and model**: Identify the agent client and model that performed the work, including relevant versions and settings such as reasoning effort.
   Take them from the environment or session records, such as the settings a client logs with each turn, rather than from recollection.
   State what remains unknown.
@@ -136,6 +139,7 @@ A case is resolved in any of these situations:
 - **Duplicate**: Another record covers the same incident.
 
 Keep a case active while a material issue, pending decision, or open observation question depends on it alone.
+Keep a useful outcome active as well until a guidance review has gathered its method.
 
 Before deleting a case, carry forward what later work still needs.
 Ensure the record that carries an open question retains the evidence summary, severity, agent and model, and expected effect.

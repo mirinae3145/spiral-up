@@ -4,13 +4,14 @@ Occurred: date or unknown.
 Recorded: date.
 Context: task or project.
 Agent: client, model, and relevant settings such as reasoning effort, from the session record, or unknown.
-Severity: level, such as high, medium, or low, and its basis.
+Severity: level, such as high, medium, or low, and its basis; for a useful outcome, what the result was worth.
 Source and version: instruction or skill source and version in effect, or unknown.
 Guidance read: instructions, skills, and references read before the observed action, and any context summary in between, from the session record, or unknown.
 
 ## Observation and evidence
 
 Describe the expected behavior, what happened, its impact, and the supporting evidence.
+For a useful outcome, describe what was done beyond what the guidance asked and the conditions under which it worked.
 
 ## Recovery and interpretation
 

@@ -3,6 +3,7 @@
 Use this procedure for accumulated cases, selected observations, and assessments of earlier improvements.
 Direct change requests enter the [Common update path](update.md) without needing this analysis.
 For accumulated cases, it also assesses the records themselves as products of the recording procedure.
+It gathers the methods that useful outcomes show and analyzes them apart from the incidents.
 
 ## Establish the evidence
 
@@ -65,6 +66,30 @@ The guidance that should have settled it can be the recording guidance, template
    A further check names the decision it informs and the evidence that would settle it.
    Make a supported improvement actionable while retaining material uncertainty and counterexamples.
    Pass its purpose, proposed scope, linked evidence, and uncertainties to the common update path.
+   The conclusion does not itself authorize application.
+
+## Learn from useful outcomes
+
+A useful outcome shows a method that worked, so the diagnosis in [Choose the intervention](#choose-the-intervention) rarely fits it.
+That diagnosis starts from a decision that went wrong.
+Concluding only that no change is needed discards the method once the case is retired.
+Gather the methods apart from the cases and analyze them as a set, instead of turning one observation into guidance:
+
+1. For each useful outcome, name what the agent or the user did that the guidance in context did not ask for.
+   Note the conditions under which it worked and the evidence that it did.
+   Treat the record's account of its own value as a claim to check, as with an incident's interpretation.
+1. Add the method where the store gathers methods, as [Gather methods](records.md#gather-methods) describes.
+   When an entry already describes the same method, add the new source and conditions to it instead of writing a second entry.
+   A method that holds only inside its project stays in that project's records and needs no entry.
+1. Leave a gathered method without a placement while it rests on one observation, unless the user decides to place it.
+   A single useful outcome shows that the method worked once under its conditions.
+   Selective records do not show how often it would.
+1. When the user asks, analyze the gathered methods.
+   In a case review, name the methods whose support has grown enough to warrant that analysis.
+   Compare a method's sources across projects, agents, and models, and look for comparable cases where its absence had a cost.
+   Check whether an existing procedure already applies it.
+1. Conclude for each analyzed method whether it stays gathered, is already covered, or belongs in a project's documents, the user's instructions, or a skill.
+   Place it as [Guidance placement](placement.md) describes, and pass a conclusion that changes guidance to the [Common update path](update.md).
    The conclusion does not itself authorize application.
 
 ## Reassess an earlier improvement

@@ -24,12 +24,14 @@ Choose the analysis needed for the input, then use the same update procedure:
 
 | Input | Entry path |
 | --- | --- |
-| Cases or observations | Read [Case analysis](references/analysis.md) to distinguish evidence from interpretations and identify a justified improvement or further check. |
+| Cases or observations | Read [Case analysis](references/analysis.md) to distinguish evidence from interpretations and identify a justified improvement or further check. It also gathers the methods that useful outcomes show. |
+| Gathered methods | Use case analysis to compare the methods gathered from useful outcomes and decide where each belongs, then enter the same update path if a change is warranted. |
 | Direct request | Establish the intended behavior and scope from the request and accessible context, then enter the common update path. |
 | Follow-up evidence | Use case analysis to assess the earlier change, then enter the same update path if another change is warranted. |
 
 In every path, read [Common update path](references/update.md) for source discovery, change design, application, validation, and follow-up.
 For case input or authorized result recording, read [Records and storage](references/records.md) for store discovery, recording permissions, and evidence preservation.
+It also says where gathered methods go.
 Keep the input's intent, evidence limits, and authorization visible throughout the update.
 
 An analysis-only request produces findings and a reviewable proposal without applying instruction or skill changes.

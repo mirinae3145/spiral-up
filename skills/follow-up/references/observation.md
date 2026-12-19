@@ -116,6 +116,7 @@ A case is resolved in any of these situations:
 - **Duplicate**: Another record covers the same incident.
 
 Keep a case active while a material issue, pending decision, or open observation question depends on it alone.
+Keep a useful outcome active as well until a guidance review has gathered its method.
 
 Before deleting a case, carry forward what later work still needs.
 Ensure the record that carries an open question retains the evidence summary, severity, agent and model, and expected effect.

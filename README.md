@@ -91,6 +91,7 @@ A closeout summary ends with its session, while a recorded case stays available 
 
 - **Wrap Up** records material observations from the task.
 - **Tune Up** compares the accumulated cases to justify and scope improvements.
+  From useful outcomes it gathers the methods that worked, apart from the cases, and analyzes them together before deciding where any belongs.
 - **Follow Up** appends later evidence to the same records.
 
 Select cases for their evidence value, such as consequential incidents or informative patterns, rather than recording every corrected retry.
