@@ -80,7 +80,7 @@ Gather the methods apart from the cases and analyze them as a set, instead of tu
    Note the conditions under which it worked and the evidence that it did.
    Treat the record's account of its own value as a claim to check, as with an incident's interpretation.
 1. Add the method where the store gathers methods, as [Gather methods](records.md#gather-methods) describes.
-   When an entry already describes the same method, add the new source and conditions to it instead of writing a second entry.
+   When an entry already describes the same method, add the new source with its origin and conditions to that entry.
    A method that holds only inside its project stays in that project's records and needs no entry.
 1. Leave a gathered method without a placement while it rests on one observation, unless the user decides to place it.
    A single useful outcome shows that the method worked once under its conditions.
