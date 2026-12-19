@@ -84,6 +84,10 @@ Retiring a case then does not discard them.
 Analyze the gathered methods as a set.
 A skill, an instruction, or a project document is a possible conclusion of that analysis, and rarely the result of one observation.
 
+An instruction from the user is evidence even when no incident accompanies it.
+Record one that the user had to repeat within a session, where the repetition needs no judgment of value.
+Record one that reaches beyond its task as well, with that reach marked as the agent's inference.
+
 Keep store discovery and placement adaptable to the selected store's guidance and actual organization.
 The existing home-relative default and optional local configuration are one supported arrangement, not a requirement for every store.
 When changing how that arrangement is interpreted, preserve documented compatibility or document an intentional migration.

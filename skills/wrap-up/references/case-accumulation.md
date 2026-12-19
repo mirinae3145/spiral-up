@@ -65,6 +65,16 @@ A consequential one-off failure can merit a record even when recurrence is unlik
 A near miss with severe potential impact can merit one even when no harm occurred.
 Reporting a material case in the summary does not substitute for recording it, because the summary is not available to later review.
 
+An instruction from the user is material in two situations, even when nothing went wrong:
+
+- **Repeated instructions**: Record an instruction the user gave again because later work in the session had not kept to it.
+  The repetition is the evidence, so the record needs no further judgment of its value, whether or not the instruction reaches beyond the task.
+  Quote the instruction, and note how often it was given and what the agent had done before each repeat.
+- **Instructions that reach beyond the task**: Record an instruction that would plausibly apply to other work and that no guidance in context carried.
+  That reach is your inference, so mark it as one and give its basis.
+  Name it in the closeout summary, where the user can confirm or correct the inference.
+  Leave out an instruction that concerns only this task's object, and treat one that guidance in context already carried as an adherence finding.
+
 Ordinary corrected tool errors, local setup discoveries, and minor implementation retries usually belong only in task context.
 Include them there when needed to explain the result or resume work.
 The ability to write "next time, check X first" does not establish case value.
