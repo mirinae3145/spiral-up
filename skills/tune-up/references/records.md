@@ -2,7 +2,7 @@
 
 Use this reference for case input or authorized result recording during a guidance update.
 It covers selecting a store, interpreting the local personal configuration, and preserving linked evidence within recording authorization.
-It also covers gathering the methods that useful outcomes show.
+It also covers gathering the methods that useful outcomes show and retiring resolved cases after the user has reviewed the judgments.
 A direct request can be completed without a case store.
 
 ## Select the store
@@ -79,6 +79,11 @@ A case is resolved in any of these situations:
 
 Keep a case active while a material issue, pending decision, or open observation question depends on it alone.
 Keep a useful outcome active as well until its method has been gathered.
+
+A review retires cases by its own judgment, so show the user those judgments before recording them.
+For each candidate, give the reason, what is carried forward, and whether the judgment could reasonably go the other way.
+Retire the cases the user confirms, and leave the others active as candidates named in the report.
+Recording authorization covers the writes and does not settle the judgments.
 
 Before deleting a case, carry forward what later work still needs.
 Ensure the record that carries an open question retains the evidence summary, severity, agent and model, and expected effect.

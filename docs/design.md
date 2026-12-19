@@ -73,6 +73,11 @@ Retire resolved cases actively so the active set holds only cases that still nee
 Once a case's decision is settled, carry forward what later work needs and leave one row in a resolution table.
 Then delete the case and its exclusive evidence.
 
+A case review settles many cases by its own judgment, so it shows those judgments to the user before recording them.
+For each candidate it gives the reason, what was carried forward, and whether the judgment could go the other way.
+Recording authorization covers the writes but does not settle the judgments.
+A closeout that retires a case on its task's evidence reports the retirement instead.
+
 A useful outcome shows a method that worked, not a decision that went wrong.
 Gather such methods apart from the cases, with the conditions under which they worked and their sources.
 Retiring a case then does not discard them.

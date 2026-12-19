@@ -15,6 +15,7 @@ Preserve original observations, distinguish evidence from interpretations, and o
 
 Retire a case once its decision is settled: an improvement addressing it was applied, no change is needed, or it duplicates another record.
 A useful outcome is settled once a guidance review has gathered its method.
+A guidance review shows the cases it judges resolved, with its reasons, before it retires them.
 Carry any open question and the evidence it needs into the record that tracks it, then delete the case and its exclusive evidence.
 Record the case ID, a short title, severity, resolution, and retirement date as one row of `resolved-cases.md`.
 
