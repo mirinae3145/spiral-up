@@ -36,7 +36,7 @@ When the input includes accumulated cases, assess the records themselves as well
 
 Carry these findings into [Choose the intervention](#choose-the-intervention) as you would findings about incidents.
 There, the decision at issue belongs to the recording session or an earlier review.
-Check the relevant recording guidance, templates, store guidance, or this analysis procedure.
+The guidance to check there can be the recording guidance, templates, store guidance, or this analysis procedure.
 
 ## Choose the intervention
 
@@ -45,12 +45,13 @@ Check the relevant recording guidance, templates, store guidance, or this analys
    Check what the guidance in context settled at each relevant decision.
 
    - If the agent acted against clear guidance, describe the departure.
-     Before restating a rule, explain how the revision would address the departure.
+     Restating the rule alone does not address a failure to follow it.
+     Explain how any proposed revision would address the departure.
    - If the agent followed the guidance, check whether the prescribed action contributed to the outcome.
-   - If the guidance left the decision open, check whether it needed to settle it.
-     Where a gap matters, prefer revising or combining existing guidance before adding a rule.
+   - If the guidance left the decision open, unclear, or conflicting, check whether it needed to settle it clearly.
+     Where such a gap or conflict matters, prefer revising or combining existing guidance before adding a rule.
 
-   Consider tool and environment problems in each case.
+   Consider tool and environment problems in each case before attributing the outcome to guidance or adherence.
    Assess cause and repeatability separately, leaving either unknown when the evidence falls short.
    For example, an explanation present in a plan may disappear from the final text.
    That omission alone establishes neither a breakdown in the model's reasoning nor a pattern across runs.

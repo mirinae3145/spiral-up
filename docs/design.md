@@ -46,8 +46,8 @@ Implementing broader workflow systems or automation is outside the current execu
 Expanding that scope requires explicit changes to routing, authorization, documentation, and validation coverage.
 
 A review can establish what went wrong while leaving the cause and likelihood of recurrence unknown.
-Weigh severity and recurrence separately when setting priorities, and explain the severity without imposing a universal scale.
-A single severe incident can justify a targeted safeguard if evidence shows how it could limit the harm, even when the cause remains unknown.
+Weigh severity alongside recurrence when setting priorities, and explain the severity without imposing a universal scale.
+A single severe incident can justify a targeted safeguard without a known cause if evidence shows how it could prevent, catch, or limit the harm.
 Compare cases of low-impact friction before adding guidance where practical.
 Consider which agents and models the evidence covers when choosing where guidance belongs.
 
