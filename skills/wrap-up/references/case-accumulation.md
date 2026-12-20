@@ -77,6 +77,7 @@ An instruction from the user is material in two situations, even when nothing we
 
 Ordinary corrected tool errors, local setup discoveries, and minor implementation retries usually belong only in task context.
 Include them there when needed to explain the result or resume work.
+Even a minor correction can merit a case when it reveals a gap in guidance or provides evidence for a decision that remains open.
 The ability to write "next time, check X first" does not establish case value.
 
 Record the observation, impact, evidence, and recovery at the detail needed for later interpretation.
