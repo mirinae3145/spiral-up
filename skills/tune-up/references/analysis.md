@@ -36,36 +36,44 @@ When the input includes accumulated cases, assess the records themselves as well
 
 Carry these findings into [Choose the intervention](#choose-the-intervention) as you would findings about incidents.
 There, the decision at issue belongs to the recording session or an earlier review.
-The guidance that should have settled it can be the recording guidance, templates, store guidance, or this analysis procedure.
+The guidance to check there can be the recording guidance, templates, store guidance, or this analysis procedure.
 
 ## Choose the intervention
 
-1. Name the decision the agent faced and check whether the guidance in its context already settled it.
-   The answer narrows the cause:
+1. Identify where the work first diverged from the expected result, as far as the evidence allows.
+   Distinguish that failure from later opportunities to catch it.
+   Check what the guidance in context settled at each relevant decision.
 
-   - If the guidance settled it and the agent acted against it, the evidence points to failure to follow adequate guidance; restating the rule does not address that.
-   - If the agent followed the guidance and the outcome was still poor, the evidence questions what the guidance decides, not its wording.
-   - If the guidance did not settle it, the evidence points to unclear, conflicting, or misplaced guidance; prefer revising or combining the text that should have settled it over adding a rule.
+   - If the agent acted against clear guidance, describe the departure.
+     Restating the rule alone does not address a failure to follow it.
+     Explain how any proposed revision would address the departure.
+   - If the agent followed the guidance, check whether the prescribed action contributed to the outcome.
+   - If the guidance left the decision open, unclear, or conflicting, check whether it needed to settle it clearly.
+     Where such a gap or conflict matters, prefer revising or combining existing guidance before adding a rule.
 
-   A tool or environment problem can be the cause in any of these cases, so consider it before attributing the incident to guidance or adherence.
-   Do not treat an unsupported diagnosis as an established explanation.
+   Consider tool and environment problems in each case before attributing the outcome to guidance or adherence.
+   Assess cause and repeatability separately, leaving either unknown when the evidence falls short.
+   For example, an explanation present in a plan may disappear from the final text.
+   That omission alone establishes neither a breakdown in the model's reasoning nor a pattern across runs.
 
    An explicit user preference can justify a change without recurring cases.
    A causal hypothesis needs evidence appropriate to its uncertainty.
    Repeated incidents invite comparison rather than automatic rule creation.
    Weigh any change's benefit against its added reading and maintenance cost, for its intended audience and at the smallest scope that addresses the evidence.
 1. Weigh severity alongside recurrence to set priority.
-   A high-severity incident can justify prioritizing an improvement from a single case, such as a targeted safeguard against that impact.
-   Keep that improvement proportionate and state its limited evidence; low-severity friction usually warrants comparison across cases first.
+   A single severe incident can justify a targeted safeguard even when the cause remains unknown.
+   Explain how the safeguard could prevent, catch, or limit the failure and what evidence supports that expectation.
+   Low-severity friction usually warrants comparison across cases first.
    When improvements compete, address higher-severity issues first unless the user sets other priorities.
-1. Place the improvement for the agents and models it concerns.
+1. If an improvement is warranted, place it for the agents and models it concerns.
    A problem confined to one model may call for agent-specific guidance or a tool fix rather than shared guidance.
    Do not generalize from one model's behavior to all agents without supporting evidence.
 1. Choose a supported conclusion, such as a targeted guidance change, a new rule or skill, consolidation or removal, further checks, or no change.
-   A tool fix may be appropriate but belongs in separate work.
+   A review can leave the cause unknown and recommend neither a change nor a further check.
    A further check names the decision it informs and the evidence that would settle it.
-   Make a supported improvement actionable while retaining material uncertainty and counterexamples.
-   Pass its purpose, proposed scope, linked evidence, and uncertainties to the common update path.
+   A tool fix may be appropriate but belongs in separate work.
+
+   For a supported improvement, pass its purpose, proposed scope, linked evidence, counterexamples, and uncertainties to the common update path.
    The conclusion does not itself authorize application.
 
 ## Learn from useful outcomes

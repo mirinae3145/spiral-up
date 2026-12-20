@@ -39,7 +39,9 @@ Example requests:
 
 Ask Tune Up to improve instructions or skills, review accumulated cases, or assess an earlier change.
 It can edit, add, consolidate, or remove guidance.
-Before proposing new wording from cases, it checks whether the guidance the agent had already settled the decision at issue.
+Before proposing new wording from cases, it checks whether the guidance available to the agent already settled the decision at issue.
+A review can identify a failure while leaving its cause unknown.
+
 Direct requests do not require prior case collection.
 You can ask for a proposal before applying changes.
 
