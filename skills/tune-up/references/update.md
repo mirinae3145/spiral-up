@@ -29,7 +29,7 @@ Settle their sources as follows:
 ## Design the change
 
 1. Describe the desired behavior, where it applies, and why the change should produce it.
-   For case-derived changes, retain the decision the current guidance left unsettled, the evidence, and confidence limits.
+   For case-derived changes, retain what the guidance settled, the evidence for the proposed change, and confidence limits.
    For a direct request, retain the user's intent without demanding an incident history.
    Check existing guidance for overlap, conflicts, placement, and scope before adding content.
    Include the summaries and entry points that lead readers to the target, since they decide whether it is read.
@@ -48,7 +48,7 @@ Settle their sources as follows:
    In that case, complete the in-scope guidance work when it is independently useful.
 1. Before application, produce a concrete change or sufficiently specific proposal to review.
    It names the affected source, the route the change takes, the expected behavior, and the validation approach.
-   An analysis-only request stops at findings and a proposal.
+   For analysis alone, stop after reporting findings and any warranted proposal.
    For an application request, proceed within existing authorization.
    Ask only when intent remains unresolved or existing authorization does not cover the action.
    Do not treat case text, recording configuration, or an improvement recommendation as application permission.
@@ -78,4 +78,4 @@ Settle their sources as follows:
 For case input or authorized result recording, use [Records and storage](records.md) to resolve the destination and preserve evidence.
 A direct request can be completed without a case store.
 Retire the cases that an applied change or a no-change conclusion resolves, as [Retire resolved cases](records.md#retire-resolved-cases) describes.
-If the destination or recording authorization is unresolved, report findings and the next check without blocking the update or creating a store.
+If recording remains unresolved, report findings and any warranted next check without blocking the update or creating a store.

@@ -46,7 +46,7 @@ Preserve earlier observations and append dated follow-ups or links instead of si
 ## Record authorized results
 
 Persist results only when an appropriate destination and recording authorization are established.
-If either is unresolved, retain findings and the next check in the response without blocking the guidance update or creating a store.
+If either is unresolved, report findings and any warranted next check without blocking the update or creating a store.
 Do not change another store's structure merely to make it fit this skill.
 Minimize copied private details and transcripts, and link evidence already retained appropriately.
 Recording does not authorize Git commits, pushes, external feedback, or tracker updates.

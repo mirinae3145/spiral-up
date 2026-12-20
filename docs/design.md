@@ -45,10 +45,11 @@ New skills can define task procedures.
 Implementing broader workflow systems or automation is outside the current execution scope.
 Expanding that scope requires explicit changes to routing, authorization, documentation, and validation coverage.
 
-Weigh an issue's severity alongside its recurrence when setting priority and the evidence a change needs.
-A high-severity incident can justify prioritizing a targeted improvement from a single case, while low-impact friction calls for comparison before adding guidance.
-Severity needs a stated basis, not a universal scale.
-Distinguish problems confined to one agent or model from those seen across them before choosing where guidance belongs.
+A review can establish what went wrong while leaving the cause and likelihood of recurrence unknown.
+Weigh severity and recurrence separately when setting priorities, and explain the severity without imposing a universal scale.
+A single severe incident can justify a targeted safeguard if evidence shows how it could limit the harm, even when the cause remains unknown.
+Compare cases of low-impact friction before adding guidance where practical.
+Consider which agents and models the evidence covers when choosing where guidance belongs.
 
 ## Optional installation managers
 
