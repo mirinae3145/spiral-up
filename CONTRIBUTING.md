@@ -9,7 +9,6 @@ See the [README](README.md) for user-facing behavior and setup, and [Design boun
 This repository contains Markdown skill packages, documentation, and an optional personal-store setup helper.
 A text editor and Git are sufficient for ordinary skill edits.
 The helper and its standard-library tests require Python 3.11 or later.
-Optional skill-authoring validators may have their own dependencies.
 
 Work in the authoritative repository checkout and inspect staged, unstaged, and untracked changes before editing.
 For an AEM-managed checkout, use AEM's source-discovery interface to confirm the source before editing.

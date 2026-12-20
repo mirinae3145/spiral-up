@@ -38,7 +38,7 @@ Settle their sources as follows:
    Place guidance among skills, user instructions, and project documents, and choose the route by who maintains the target, as [Guidance placement](placement.md) describes.
    Follow the user's instruction-file policy.
    This workflow does not require a repository-local `AGENTS.md`.
-1. For skill creation or revision, use available skill-authoring guidance and validators.
+1. For skill creation or revision, use available skill-authoring guidance.
    Preserve discoverability and authorization boundaries.
    Package necessary references with the skill rather than requiring a sibling skill's installed files.
    Add scripts, assets, or a mandatory record schema only when there is a concrete need.
