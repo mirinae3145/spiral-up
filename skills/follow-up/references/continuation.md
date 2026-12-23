@@ -8,8 +8,10 @@ No guidance improvement or observation question is required.
 Check the actual artifacts and work state before executing the handoff's suggested next step.
 For repository work, inspect the current branch, relevant changes, and untracked files.
 Use revisions or diffs as needed to understand what changed since the handoff.
-Preserve existing work and identify completed, superseded, conflicting, or still-open items.
 Inspect external state only when relevant and accessible through authorized tools.
+
+Preserve existing work and identify completed, superseded, or conflicting items.
+Among the rest, distinguish choices the user has yet to make, decided work that awaits execution or verification, and optional proposals.
 
 Use earlier validation as evidence within its known revision and environment.
 Reuse results when intervening changes cannot affect them.
